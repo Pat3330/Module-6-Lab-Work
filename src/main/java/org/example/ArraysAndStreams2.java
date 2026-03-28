@@ -40,6 +40,7 @@ public class ArraysAndStreams2 {
                       .collect(Collectors.toList())
               );
 
+
       // strings that start with a vowel (case-insensitive) sorted descending
       System.out.printf("Concatenate all the strings into a single string, separated by a comma: %s%n",
               Arrays.stream(strings)
