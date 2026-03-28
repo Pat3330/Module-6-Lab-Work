@@ -32,6 +32,25 @@ public class ArraysAndStreams2 {
                .filter(s -> s.compareToIgnoreCase("n") < 0)
                .sorted(String.CASE_INSENSITIVE_ORDER.reversed())
                .collect(Collectors.toList()));
+
+      System.out.printf("strings that start with a vowel: %s%n",
+              Arrays.stream(strings)
+                      .filter(s -> s.matches("^[aeiou].*"))
+                      .sorted(String.CASE_INSENSITIVE_ORDER)
+                      .collect(Collectors.toList())
+              );
+
+
+      System.out.printf("Concateate all the strings into a single string, separated by a comma: %s%n",
+              Arrays.stream(strings)
+                      .collect(Collectors.joining(", "))
+      );
+
+      System.out.printf("Count the number of strings that contain more than 5 characters: %d%n",
+              Arrays.stream(strings)
+                      .filter(s -> s.length() > 5)
+                      .count());
+
    }
 } 
 
